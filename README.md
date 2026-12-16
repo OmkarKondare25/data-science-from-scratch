@@ -4,6 +4,10 @@ Notes and practice code from the *Complete Data Science, ML, DL, NLP Bootcamp* (
 
 **Goal:** Data scientist / ML engineer / GenAI engineer.
 
+**Learning plan:** [LEARNING_PLAN.md](LEARNING_PLAN.md) — 24 weeks, mini projects and portfolio projects. [Interactive tracker](https://claude.ai/artifact/HJV5XjCiYMBsDUX2JP9RDh).
+
+**Study guides:** `RESOURCES.md` in every part folder. **Tutorials:** `<part>/practice/wNN-*/README.md` for weekly mini projects, [projects/](projects/) for the six portfolio projects.
+
 **My notes:** [MY_NOTES.md](MY_NOTES.md) — doubts and answers outside the syllabus, commands, errors and fixes.
 
 ## Progress

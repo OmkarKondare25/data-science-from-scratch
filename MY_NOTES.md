@@ -19,6 +19,26 @@ Full study notes: [Complete Data Science, ML, DL & NLP Bootcamp — Course Guide
 
 ## Doubts & answers log
 
+### 2026-12-16 — Where are the study guides and project tutorials?
+- **Q:** Can the resources live in my folder, and can every project have a full from-scratch tutorial?
+- **A:** Yes. Every part folder has a `RESOURCES.md` study guide: concepts with code, Mermaid diagrams, a cheat sheet, exercises, interview questions, links and a self-check. Every weekly mini project has a tutorial at `<part>/practice/wNN-<name>/README.md`; work through it and write the code in that folder. The six portfolio projects have tutorials in `projects/pN-<name>/README.md`, each built in its own GitHub repo. The tracker and LEARNING_PLAN.md show the path for every week.
+  - Datasets, `.db` files and models stay local because `.gitignore` ignores them; each tutorial says where to download data again.
+  - Sample outputs in the tutorials are approximate ("something like"); your numbers will differ slightly.
+  - Packages are installed per tutorial (its Setup section), not all at once.
+
+### 2026-12-16 — My learning plan and tracker
+- **Q:** I want a plan to follow, with detailed resources, small and big projects with tutorials, visuals, videos, and a tracker for my full progress.
+- **A:** A 24-week plan in 6 phases: Foundations (1–4), Statistics & EDA (5–7), Classical ML (8–12), MLOps (13–15), Deep learning & NLP (16–19), GenAI engineering (20–24). Each week has topics, Watch/Read/Do resources and a mini project. Six portfolio projects run alongside: churn system, bank recon matcher, demand forecasting, ticket classifier, production RAG, data-analyst agent with MCP.
+  - Interactive tracker (ticks save to my claude.ai account): https://claude.ai/artifact/HJV5XjCiYMBsDUX2JP9RDh
+  - Markdown copy in this repo: [LEARNING_PLAN.md](LEARNING_PLAN.md)
+  - Routine: about 12 h a week. Mon–Thu course videos, Fri reading and 2 SQL problems, Sat mini project, Sun finish, push and update these notes.
+
+### 2026-12-16 — Pushing my work with the git command line
+- **Q:** How do I push everything to GitHub from the terminal?
+- **A:** From `D:\Data Science`: `git status` (check that no venv, `.env` or data files are listed) → `git add .` → `git commit -m "what I did"` → `git push`. `git log --oneline -3` shows whether the last commit reached GitHub: `origin/main` next to it means it did.
+  - "Everything up-to-date" means there's no new commit to send; commit first.
+  - "LF will be replaced by CRLF" is only a line-ending warning. It's safe to ignore; `git config --global core.autocrlf true` reduces it.
+
 ### 2026-11-09 — Can I create multiple venvs?
 - **Q:** Can we create more than one virtual environment?
 - **A:** Yes — each venv is just a folder with its own Python and libraries. Use one per project (each portfolio repo gets its own), one per Python version, or separate ones for heavy stacks (e.g. TensorFlow vs PyTorch). For course practice, one venv in `D:\Data Science` is enough.
